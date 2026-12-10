@@ -10,7 +10,7 @@ the deployment repository, with the install guide and the architecture.
 | Install | [modelsphere](https://github.com/modelsphere/modelsphere) | Installs the whole stack: Ansible, helmfile, offline bundle |
 | | [helm-charts](https://github.com/modelsphere/helm-charts) | Helm charts for the sglang and vllm engines and the routing components |
 | | [model-catalog](https://github.com/modelsphere/model-catalog) | The models swiss can deploy, and how to serve each one: engine, image, flags, GPUs, tuned variants |
-| Routing | [higress](https://github.com/modelsphere/higress) | Optional OpenAI-compatible entry in front of the router: per-caller API keys, token metrics, tiered failover |
+| Routing | [higress](https://github.com/modelsphere/higress) | OpenAI-compatible entry in front of the router: per-caller API keys, token metrics, tiered failover |
 | | [llm-openresty](https://github.com/modelsphere/llm-openresty) | Session-affinity router, request logging and metrics |
 | | [cache_aware_router](https://github.com/modelsphere/cache_aware_router) | Routes to the replica holding the longest matching prompt prefix |
 | | [autoconfig](https://github.com/modelsphere/autoconfig) | Keeps the routing layer's config in sync with the model backends |
